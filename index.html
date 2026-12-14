@@ -1,0 +1,61 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;">
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UNKNOWN FILE</title>
+    <style>
+        body {
+            background-color: black;
+            color: #00ff00;
+            font-family: monospace;
+            text-align: center;
+            padding: 50px;
+        }
+
+        input, button {
+            background: black;
+            color: #00ff00;
+            border: 1px solid #00ff00;
+            padding: 10px;
+            font-family: monospace;
+        }
+
+        button {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>UNKNOWN FILE</h1>
+    <p>ACCESS RESTRICTED.</p>
+    <p>Enter the correct password to continue.</p>
+
+    <input type="text" id="password" placeholder="Enter password">
+    <button onclick="checkPassword()">SUBMIT</button>
+
+    <p id="result"></p>
+
+    <script>
+        function checkPassword() {
+            let answer = document.getElementById("password").value;
+
+            if (answer === "ENIGMA") {
+                document.getElementById("result").innerHTML =
+                "ACCESS GRANTED. THE FILE IS NOT EMPTY.";
+            } else {
+                document.getElementById("result").innerHTML =
+                "ACCESS DENIED. TRY AGAIN.";
+            }
+        }
+    </script>
+
+</body>
+</html>
+</pre>
+        </body>
+    </html>
